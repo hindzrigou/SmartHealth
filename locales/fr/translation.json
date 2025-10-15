@@ -1,0 +1,96 @@
+{
+  "common": {
+    "appName": "SmartHealth",
+    "tagline": "Votre santé, notre priorité",
+    "login": "Se connecter",
+    "signup": "Créer un compte",
+    "logout": "Se déconnecter",
+    "dashboard": "Tableau de bord",
+    "home": "Accueil",
+    "about": "À propos",
+    "contact": "Contact",
+    "faq": "FAQ",
+    "privacy": "Politique de confidentialité",
+    "terms": "Mentions légales",
+    "loading": "Chargement...",
+    "error": "Une erreur s'est produite",
+    "success": "Succès",
+    "cancel": "Annuler",
+    "confirm": "Confirmer",
+    "save": "Enregistrer",
+    "edit": "Modifier",
+    "delete": "Supprimer",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "back": "Retour"
+  },
+  "hero": {
+    "title": "Télésanté accessible 24/7",
+    "subtitle": "Consultez des médecins, gérez vos ordonnances et accédez à vos résultats médicaux en ligne",
+    "cta": "Commencer maintenant",
+    "features": "Nos fonctionnalités"
+  },
+  "features": {
+    "aiDiagnosis": {
+      "title": "Pré-diagnostic IA",
+      "description": "Assistant médical intelligent disponible 24/7 pour vous guider"
+    },
+    "appointments": {
+      "title": "Prise de rendez-vous",
+      "description": "Réservez facilement avec vos médecins préférés"
+    },
+    "ehr": {
+      "title": "Dossier médical électronique",
+      "description": "Accédez à votre historique médical en toute sécurité"
+    },
+    "prescriptions": {
+      "title": "Ordonnances numériques",
+      "description": "Recevez et gérez vos ordonnances en ligne"
+    }
+  },
+  "auth": {
+    "email": "Email",
+    "password": "Mot de passe",
+    "confirmPassword": "Confirmer le mot de passe",
+    "forgotPassword": "Mot de passe oublié ?",
+    "noAccount": "Pas encore de compte ?",
+    "hasAccount": "Déjà un compte ?",
+    "role": "Je suis un(e)",
+    "roles": {
+      "patient": "Patient",
+      "doctor": "Médecin",
+      "pharmacy": "Pharmacie",
+      "laboratory": "Laboratoire"
+    }
+  },
+  "patient": {
+    "dashboard": "Tableau de bord patient",
+    "appointments": "Mes rendez-vous",
+    "medicalRecord": "Mon dossier médical",
+    "prescriptions": "Mes ordonnances",
+    "findDoctor": "Trouver un médecin",
+    "chatbot": "Assistant médical"
+  },
+  "doctor": {
+    "dashboard": "Tableau de bord médecin",
+    "schedule": "Mon agenda",
+    "patients": "Mes patients",
+    "createPrescription": "Créer une ordonnance"
+  },
+  "chatbot": {
+    "disclaimer": "Ce service fournit une assistance informative et ne remplace pas un diagnostic médical professionnel.",
+    "placeholder": "Décrivez vos symptômes...",
+    "greeting": "Bonjour ! Je suis votre assistant médical. Comment puis-je vous aider aujourd'hui ?"
+  },
+  "booking": {
+    "selectDoctor": "Sélectionner un médecin",
+    "selectDate": "Choisir une date",
+    "selectTime": "Choisir l'heure",
+    "customTime": "Choisir l'heure qui me convient",
+    "confirmBooking": "Confirmer le rendez-vous",
+    "specialty": "Spécialité",
+    "city": "Ville",
+    "price": "Tarif",
+    "rating": "Note"
+  }
+}

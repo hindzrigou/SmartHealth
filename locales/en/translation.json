@@ -1,0 +1,96 @@
+{
+  "common": {
+    "appName": "SmartHealth",
+    "tagline": "Your health, our priority",
+    "login": "Log in",
+    "signup": "Sign up",
+    "logout": "Log out",
+    "dashboard": "Dashboard",
+    "home": "Home",
+    "about": "About",
+    "contact": "Contact",
+    "faq": "FAQ",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "success": "Success",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "search": "Search",
+    "filter": "Filter",
+    "back": "Back"
+  },
+  "hero": {
+    "title": "24/7 Accessible Telehealth",
+    "subtitle": "Consult doctors, manage prescriptions, and access your medical records online",
+    "cta": "Get started now",
+    "features": "Our features"
+  },
+  "features": {
+    "aiDiagnosis": {
+      "title": "AI Pre-diagnosis",
+      "description": "Intelligent medical assistant available 24/7 to guide you"
+    },
+    "appointments": {
+      "title": "Appointment Booking",
+      "description": "Easily book with your preferred doctors"
+    },
+    "ehr": {
+      "title": "Electronic Health Record",
+      "description": "Access your medical history securely"
+    },
+    "prescriptions": {
+      "title": "Digital Prescriptions",
+      "description": "Receive and manage your prescriptions online"
+    }
+  },
+  "auth": {
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm password",
+    "forgotPassword": "Forgot password?",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "role": "I am a",
+    "roles": {
+      "patient": "Patient",
+      "doctor": "Doctor",
+      "pharmacy": "Pharmacy",
+      "laboratory": "Laboratory"
+    }
+  },
+  "patient": {
+    "dashboard": "Patient Dashboard",
+    "appointments": "My Appointments",
+    "medicalRecord": "My Medical Record",
+    "prescriptions": "My Prescriptions",
+    "findDoctor": "Find a Doctor",
+    "chatbot": "Medical Assistant"
+  },
+  "doctor": {
+    "dashboard": "Doctor Dashboard",
+    "schedule": "My Schedule",
+    "patients": "My Patients",
+    "createPrescription": "Create Prescription"
+  },
+  "chatbot": {
+    "disclaimer": "This service provides informative assistance and does not replace professional medical diagnosis.",
+    "placeholder": "Describe your symptoms...",
+    "greeting": "Hello! I'm your medical assistant. How can I help you today?"
+  },
+  "booking": {
+    "selectDoctor": "Select a doctor",
+    "selectDate": "Choose a date",
+    "selectTime": "Choose time",
+    "customTime": "Choose a time that suits me",
+    "confirmBooking": "Confirm appointment",
+    "specialty": "Specialty",
+    "city": "City",
+    "price": "Price",
+    "rating": "Rating"
+  }
+}
